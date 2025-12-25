@@ -3,7 +3,6 @@ package middleware
 import (
 	"errors"
 	"net/http"
-
 	"github.com/Annatar3/goapi/api"
 	"github.com/Annatar3/goapi/internal/tools"
 	log "github.com/sirupsen/logrus"
